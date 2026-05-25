@@ -21,8 +21,5 @@ env/
 # Mac
 .DS_Store
 
-# Claude Code 内部 (绝不要推上去)
-.claude/
-
 # 数据文件 (大且公开, 可以从 Kaggle 重新下载)
 data/*.csv
